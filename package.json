@@ -3,10 +3,10 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "main": "electron/main.cjs",
+  "main": "dist-electron/electron/main.js",
   "scripts": {
     "dev": "vite",
-    "electron": "electron .",
+    "electron": "tsc -b && electron .",
     "build": "tsc -b && vite build",
     "start": "concurrently \"npm run dev\" \"wait-on http://localhost:5173 && npm run electron\"",
     "lint": "eslint .",

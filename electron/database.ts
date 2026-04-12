@@ -1,6 +1,5 @@
-// electron/database.js
 import Database from "better-sqlite3";
-import path from "path";
+import path from "node:path";
 import { app } from "electron";
 
 const db = new Database(path.join(app.getPath("userData"), "ryoku.db"));
